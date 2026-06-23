@@ -178,3 +178,21 @@ Dashboard Pages:
 ## Results
 
 This project successfully identified key churn drivers and developed predictive models capable of supporting customer retention initiatives. The combination of analytics, machine learning, and dashboarding provides a comprehensive solution for churn analysis and decision-making.
+
+## Dashboard Screenshots
+
+### Executive Summary
+
+![Executive Summary](screenshots/executive_summary.png)
+
+### Churn Drivers
+
+![Churn Drivers](screenshots/churn_drivers.png)
+
+### Customer Segmentation
+
+![Customer Segmentation](screenshots/customer_segmentation.png)
+
+### Executive Recommendations
+
+![Executive Recommendations](screenshots/recommendations.png)
